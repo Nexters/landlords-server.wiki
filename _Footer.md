@@ -1,1 +1,1 @@
-NEXTERS 17th season
+NEXTERS 17th project
