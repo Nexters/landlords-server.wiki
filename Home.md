@@ -1,1 +1,1 @@
-Welcome to the landlords-server wiki!
+[개발 프로세스](개발-프로세스)
